@@ -1,0 +1,347 @@
+/* ============ RESET & GLOBAL ============ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #000;
+  background: #fff;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* ============ HEADER ============ */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  z-index: 1000;
+  transition: 0.4s;
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  opacity: 0.6;
+}
+
+.lang-switch button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 8px;
+  color: #000;
+  transition: 0.3s;
+}
+
+.lang-switch button:hover {
+  opacity: 0.6;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+/* ============ HERO SECTION ============ */
+.hero {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 110%;
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.6);
+  transform: scale(1.05);
+  animation: zoomBg 14s ease-in-out infinite alternate;
+  z-index: -1;
+}
+
+@keyframes zoomBg {
+  from { transform: scale(1); }
+  to { transform: scale(1.1); }
+}
+
+.hero-text {
+  max-width: 900px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+  padding: 40px;
+}
+
+.hero-text h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 1.4rem;
+  line-height: 1.8;
+}
+
+/* ============ CONTENT SECTIONS ============ */
+section {
+  padding: 120px 15%;
+}
+
+.fade-section {
+  opacity: 0;
+  transform: translateY(80px);
+  transition: all 1.2s cubic-bezier(.2, .6, .3, 1);
+}
+
+.fade-section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ============ ABOUT ============ */
+#about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+#about p {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  line-height: 1.9;
+}
+
+/* ============ CEO SECTION ============ */
+.ceo-section {
+  text-align: center;
+  background: #f8f8f8;
+}
+
+.ceo-photo {
+  width: 320px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.ceo-text h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.ceo-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ============ SERVICES ============ */
+.services {
+  background: #fff;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+.service-item {
+  background: #f8f8f8;
+  padding: 50px 35px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #000;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+  transition: 0.5s;
+}
+
+.service-item:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+}
+
+.service-item h3 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+}
+
+.service-item p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* ============ CONTACT ============ */
+.contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+}
+
+.contact p {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.contact a {
+  color: #000;
+  text-decoration: none;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+.contact-form label {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.contact-form button {
+  padding: 12px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  opacity: 0.8;
+}
+
+/* ============ FOOTER ============ */
+footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 25px;
+  font-size: 0.9rem;
+}
+
+/* ============ RESPONSIVE DESIGN ============ */
+@media (max-width: 1024px) {
+  .header {
+    padding: 15px 40px;
+  }
+
+  .hero-text h1 {
+    font-size: 3rem;
+  }
+
+  section {
+    padding: 100px 10%;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .nav.active {
+    display: block;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    text-align: center;
+    padding: 20px 0;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+
+  section {
+    padding: 80px 8%;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-text p {
+    font-size: 0.95rem;
+  }
+
+  .ceo-photo {
+    width: 250px;
+  }
+}

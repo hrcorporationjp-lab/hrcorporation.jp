@@ -1,0 +1,49 @@
+{
+  "ja": {
+    "heroTitle": "日本から世界へ。<br>信頼のその先へ。",
+    "heroText": "誠実なものづくりを世界へ。H.Rコーポレーション株式会社は、日本の技術を輸出するリーディングカンパニーです。",
+    "aboutTitle": "ブランドストーリー",
+    "aboutText1": "1987年の創業以来、日本の技術力と誠実なものづくりを軸に、世界との信頼を築いてきました。",
+    "aboutText2": "「日本の価値を必要とされる場所へ届ける」使命を胸に、38年もの間挑戦を続けています。",
+    "ceoTitle": "代表取締役社長",
+    "ceoMessage": "「私たちは、日本の技術と信頼を世界へ広げる使命を胸に、一つひとつの出会いと取引に誠実に向き合っています。」",
+    "serviceTitle": "サービス",
+    "contactTitle": "お問い合わせ"
+  },
+
+  "en": {
+    "heroTitle": "From Japan to the World.<br>Beyond Trust.",
+    "heroText": "Delivering Japan’s craftsmanship and integrity worldwide. H.R Corporation Co., Ltd. is a leading exporter of Japanese technology.",
+    "aboutTitle": "Our Story",
+    "aboutText1": "Since 1987, we have built global trust based on Japanese technology and sincere manufacturing.",
+    "aboutText2": "Driven by our mission to deliver Japan’s true value wherever it’s needed.",
+    "ceoTitle": "President & CEO",
+    "ceoMessage": "“We carry Japan’s technology and trust to the world, with sincerity in every encounter and partnership.”",
+    "serviceTitle": "Our Services",
+    "contactTitle": "Contact Us"
+  },
+
+  "es": {
+    "heroTitle": "De Japón al mundo.<br>Más allá de la confianza.",
+    "heroText": "Llevamos la artesanía y la integridad japonesas al mundo. H.R Corporation Co., Ltd. es un exportador líder de tecnología japonesa.",
+    "aboutTitle": "Nuestra Historia",
+    "aboutText1": "Desde 1987, hemos construido confianza global basada en la tecnología japonesa y la fabricación sincera.",
+    "aboutText2": "Impulsados por la misión de llevar el verdadero valor de Japón a donde se necesite.",
+    "ceoTitle": "Presidente y CEO",
+    "ceoMessage": "“Llevamos la tecnología y la confianza de Japón al mundo, con sinceridad en cada encuentro y relación.”",
+    "serviceTitle": "Servicios",
+    "contactTitle": "Contáctenos"
+  },
+
+  "ur": {
+    "heroTitle": "جاپان سے دنیا تک۔<br>اعتماد سے آگے۔",
+    "heroText": "ہم جاپانی مہارت اور دیانتداری کو دنیا بھر میں پہنچاتے ہیں۔ H.R کارپوریشن کمپنی جاپانی ٹیکنالوجی کی معروف برآمد کنندہ ہے۔",
+    "aboutTitle": "ہماری کہانی",
+    "aboutText1": "1987 سے، ہم جاپانی ٹیکنالوجی اور مخلص مینوفیکچرنگ کی بنیاد پر عالمی اعتماد قائم کر رہے ہیں۔",
+    "aboutText2": "ہماری مشن جاپان کی اصل قدر کو وہاں پہنچانا ہے جہاں اس کی ضرورت ہو۔",
+    "ceoTitle": "صدر و سی ای او",
+    "ceoMessage": "“ہم جاپان کی ٹیکنالوجی اور اعتماد کو دنیا تک پہنچا رہے ہیں، ہر ملاقات اور شراکت میں دیانت کے ساتھ۔”",
+    "serviceTitle": "ہماری خدمات",
+    "contactTitle": "رابطہ کریں"
+  }
+}

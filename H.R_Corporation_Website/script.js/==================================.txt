@@ -1,0 +1,74 @@
+/* =========================================
+   H.R Corporation Co., Ltd. — Script File
+   ========================================= */
+
+// ---- Scroll-based fade-in animation ----
+const sections = document.querySelectorAll(".fade-section");
+window.addEventListener("scroll", () => {
+  sections.forEach(sec => {
+    const rect = sec.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 100) sec.classList.add("visible");
+  });
+});
+
+// ---- Mobile menu toggle ----
+const menuToggle = document.getElementById("menu-toggle");
+const nav = document.querySelector(".nav");
+if (menuToggle) {
+  menuToggle.addEventListener("click", () => nav.classList.toggle("active"));
+}
+
+// ---- Parallax background effect for Hero ----
+const heroBg = document.querySelector(".hero-bg");
+window.addEventListener("scroll", () => {
+  const scrollY = window.scrollY;
+  if (heroBg) {
+    heroBg.style.transform = `translateY(${scrollY * 0.3}px) scale(1.1)`;
+  }
+});
+
+// ---- Multilingual system ----
+const langButtons = document.querySelectorAll(".lang-switch button");
+let currentLang = localStorage.getItem("lang") || "ja";
+
+async function loadLang(lang) {
+  try {
+    const res = await fetch("lang.json");
+    const data = await res.json();
+    applyLang(data[lang]);
+    localStorage.setItem("lang", lang);
+  } catch (error) {
+    console.error("言語データの読み込みに失敗しました:", error);
+  }
+}
+
+function applyLang(texts) {
+  if (!texts) return;
+  document.querySelectorAll("[data-key]").forEach(el => {
+    const key = el.getAttribute("data-key");
+    if (texts[key]) el.innerHTML = texts[key];
+  });
+}
+
+langButtons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    const label = btn.textContent.trim();
+    const langCode =
+      label === "日本語" ? "ja" :
+      label === "EN" ? "en" :
+      label === "ES" ? "es" :
+      "ur";
+    loadLang(langCode);
+  });
+});
+
+// Load saved language
+loadLang(currentLang);
+
+// ---- Form submission feedback (optional) ----
+const contactForm = document.querySelector(".contact-form");
+if (contactForm) {
+  contactForm.addEventListener("submit", () => {
+    alert("送信ありがとうございます！ Thank you for contacting H.R Corporation Co., Ltd.");
+  });
+}
